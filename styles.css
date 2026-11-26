@@ -1,0 +1,205 @@
+body {
+    background-color: #ffffff;
+    color: #000000;
+    font-family: "Times New Roman", Times, serif;
+    margin: 12px;
+    padding: 0;
+    line-height: 1.35;
+}
+
+a:link {
+    color: #0000ee;
+    text-decoration: underline;
+}
+
+a:visited {
+    color: #551a8b;
+}
+
+a:active {
+    color: #ee0000;
+}
+
+.container {
+    max-width: 740px;
+    margin: 0 auto;
+}
+
+header-banner {
+    text-align: center;
+    margin-bottom: 8px;
+}
+
+.logo-title {
+    font-family: "Times New Roman", Times, serif;
+    font-size: 40px;
+    font-weight: bold;
+    color: #ff0000;
+    letter-spacing: -1px;
+    margin: 0;
+    line-height: 1;
+}
+
+.logo-sub {
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 11px;
+    color: #000000;
+    margin-top: 4px;
+    padding-bottom: 8px;
+    border-bottom: 1px solid #999999;
+}
+
+.ascii-wrapper {
+    background-color: #f8f8f8;
+    border: 1px inset #cccccc;
+    padding: 8px;
+    margin: 12px 0;
+    overflow-x: auto;
+}
+
+pre.ascii-art {
+    font-family: "Courier New", Courier, monospace;
+    font-size: 10px;
+    line-height: 1.05;
+    margin: 0;
+    color: #000000;
+}
+
+table.directory-table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 8px;
+}
+
+td.dir-col {
+    width: 50%;
+    vertical-align: top;
+    padding: 4px 10px;
+}
+
+.cat-header {
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 14px;
+    font-weight: bold;
+    background-color: #dcdcdc;
+    border-top: 1px solid #888888;
+    border-bottom: 1px solid #888888;
+    padding: 2px 6px;
+    margin-bottom: 6px;
+}
+
+ul.dir-list {
+    margin: 0 0 14px 18px;
+    padding: 0;
+    list-style-type: square;
+}
+
+ul.dir-list li {
+    margin-bottom: 5px;
+    font-size: 14px;
+}
+
+.item-meta {
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 11px;
+    color: #444444;
+}
+
+.new-badge {
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 10px;
+    font-weight: bold;
+    color: #ff0000;
+}
+
+.discord-link-btn {
+    background: none;
+    border: none;
+    padding: 0;
+    font-family: "Times New Roman", Times, serif;
+    font-size: 14px;
+    color: #0000ee;
+    text-decoration: underline;
+    cursor: pointer;
+}
+
+.discord-link-btn:active {
+    color: #ee0000;
+}
+
+.copy-status {
+    font-family: "Courier New", Courier, monospace;
+    font-size: 11px;
+    color: #008000;
+    font-weight: bold;
+}
+
+/* Last.fm Embed Frame */
+.music-box {
+    border: 2px groove #cccccc;
+    padding: 6px;
+    background-color: #f4f4f4;
+    margin-top: 8px;
+}
+
+.lastfm-crop {
+    width: 100%;
+    height: 94px;
+    overflow: hidden;
+    position: relative;
+    border: 1px inset #999999;
+    background-color: #ffffff;
+}
+
+iframe.lastfm-stats {
+    position: absolute;
+    top: -38px;
+    left: -82px;
+    width: calc(100% + 82px);
+    height: 138px;
+    border: none;
+    background-color: #ffffff;
+    display: block;
+}
+
+hr.retro-hr {
+    border: 0;
+    border-top: 1px solid #999999;
+    border-bottom: 1px solid #eeeeee;
+    margin: 14px 0;
+}
+
+/* Footer & Webring */
+footer {
+    text-align: center;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 11px;
+    color: #333333;
+    margin-top: 16px;
+    padding-bottom: 16px;
+}
+
+.hit-counter {
+    display: inline-block;
+    background-color: #000000;
+    color: #00ff00;
+    font-family: "Courier New", Courier, monospace;
+    font-size: 12px;
+    font-weight: bold;
+    padding: 2px 6px;
+    border: 2px inset #888888;
+    letter-spacing: 2px;
+    margin-top: 6px;
+}
+
+@media (max-width: 600px) {
+    td.dir-col {
+        display: block;
+        width: 100%;
+        padding: 4px 0;
+    }
+
+    pre.ascii-art {
+        font-size: 7px;
+    }
+}
