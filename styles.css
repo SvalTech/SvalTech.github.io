@@ -1,6 +1,68 @@
+:root {
+    color-scheme: light;
+    --bg-color: #ffffff;
+    --text-color: #000000;
+    --link-color: #0000ee;
+    --link-visited: #551a8b;
+    --link-active: #ee0000;
+    --accent-red: #ff0000;
+    --border-mid: #999999;
+    --border-light: #cccccc;
+    --border-cat: #888888;
+    --border-hr-bottom: #eeeeee;
+    --ascii-bg: #f8f8f8;
+    --cat-bg: #dcdcdc;
+    --meta-color: #444444;
+    --copy-color: #008000;
+    --music-bg: #f4f4f4;
+    --footer-color: #333333;
+}
+
+[data-theme="dark"] {
+    color-scheme: dark;
+    --bg-color: #111111;
+    --text-color: #e0e0e0;
+    --link-color: #6699ff;
+    --link-visited: #cc88ff;
+    --link-active: #ff5555;
+    --accent-red: #ff3333;
+    --border-mid: #555555;
+    --border-light: #444444;
+    --border-cat: #555555;
+    --border-hr-bottom: #222222;
+    --ascii-bg: #181818;
+    --cat-bg: #262626;
+    --meta-color: #aaaaaa;
+    --copy-color: #44cc44;
+    --music-bg: #1a1a1a;
+    --footer-color: #aaaaaa;
+}
+
+@media (prefers-color-scheme: dark) {
+    :root:not([data-theme="light"]) {
+        color-scheme: dark;
+        --bg-color: #111111;
+        --text-color: #e0e0e0;
+        --link-color: #6699ff;
+        --link-visited: #cc88ff;
+        --link-active: #ff5555;
+        --accent-red: #ff3333;
+        --border-mid: #555555;
+        --border-light: #444444;
+        --border-cat: #555555;
+        --border-hr-bottom: #222222;
+        --ascii-bg: #181818;
+        --cat-bg: #262626;
+        --meta-color: #aaaaaa;
+        --copy-color: #44cc44;
+        --music-bg: #1a1a1a;
+        --footer-color: #aaaaaa;
+    }
+}
+
 body {
-    background-color: #ffffff;
-    color: #000000;
+    background-color: var(--bg-color);
+    color: var(--text-color);
     font-family: "Times New Roman", Times, serif;
     margin: 12px;
     padding: 0;
@@ -8,16 +70,16 @@ body {
 }
 
 a:link {
-    color: #0000ee;
+    color: var(--link-color);
     text-decoration: underline;
 }
 
 a:visited {
-    color: #551a8b;
+    color: var(--link-visited);
 }
 
 a:active {
-    color: #ee0000;
+    color: var(--link-active);
 }
 
 .container {
@@ -34,24 +96,48 @@ header-banner {
     font-family: "Times New Roman", Times, serif;
     font-size: 40px;
     font-weight: bold;
-    color: #ff0000;
+    color: var(--accent-red);
     letter-spacing: -1px;
     margin: 0;
     line-height: 1;
 }
 
 .logo-sub {
+    display: flex;
+    justify-content: space-between;
+    align-items: baseline;
+    flex-wrap: wrap;
+    gap: 4px 12px;
     font-family: Arial, Helvetica, sans-serif;
     font-size: 11px;
-    color: #000000;
+    color: var(--text-color);
     margin-top: 4px;
     padding-bottom: 8px;
-    border-bottom: 1px solid #999999;
+    border-bottom: 1px solid var(--border-mid);
+}
+
+.theme-toggle {
+    white-space: nowrap;
+}
+
+.theme-toggle-btn {
+    background: none;
+    border: none;
+    padding: 0;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 11px;
+    color: var(--link-color);
+    text-decoration: underline;
+    cursor: pointer;
+}
+
+.theme-toggle-btn:active {
+    color: var(--link-active);
 }
 
 .ascii-wrapper {
-    background-color: #f8f8f8;
-    border: 1px inset #cccccc;
+    background-color: var(--ascii-bg);
+    border: 1px inset var(--border-light);
     padding: 8px;
     margin: 12px 0;
     overflow-x: auto;
@@ -62,7 +148,7 @@ pre.ascii-art {
     font-size: 10px;
     line-height: 1.05;
     margin: 0;
-    color: #000000;
+    color: var(--text-color);
 }
 
 table.directory-table {
@@ -81,9 +167,9 @@ td.dir-col {
     font-family: Arial, Helvetica, sans-serif;
     font-size: 14px;
     font-weight: bold;
-    background-color: #dcdcdc;
-    border-top: 1px solid #888888;
-    border-bottom: 1px solid #888888;
+    background-color: var(--cat-bg);
+    border-top: 1px solid var(--border-cat);
+    border-bottom: 1px solid var(--border-cat);
     padding: 2px 6px;
     margin-bottom: 6px;
 }
@@ -102,14 +188,14 @@ ul.dir-list li {
 .item-meta {
     font-family: Arial, Helvetica, sans-serif;
     font-size: 11px;
-    color: #444444;
+    color: var(--meta-color);
 }
 
 .new-badge {
     font-family: Arial, Helvetica, sans-serif;
     font-size: 10px;
     font-weight: bold;
-    color: #ff0000;
+    color: var(--accent-red);
 }
 
 .discord-link-btn {
@@ -118,27 +204,27 @@ ul.dir-list li {
     padding: 0;
     font-family: "Times New Roman", Times, serif;
     font-size: 14px;
-    color: #0000ee;
+    color: var(--link-color);
     text-decoration: underline;
     cursor: pointer;
 }
 
 .discord-link-btn:active {
-    color: #ee0000;
+    color: var(--link-active);
 }
 
 .copy-status {
     font-family: "Courier New", Courier, monospace;
     font-size: 11px;
-    color: #008000;
+    color: var(--copy-color);
     font-weight: bold;
 }
 
 /* Last.fm Embed Frame */
 .music-box {
-    border: 2px groove #cccccc;
+    border: 2px groove var(--border-light);
     padding: 6px;
-    background-color: #f4f4f4;
+    background-color: var(--music-bg);
     margin-top: 8px;
 }
 
@@ -147,8 +233,8 @@ ul.dir-list li {
     height: 94px;
     overflow: hidden;
     position: relative;
-    border: 1px inset #999999;
-    background-color: #ffffff;
+    border: 1px inset var(--border-mid);
+    background-color: var(--bg-color);
 }
 
 iframe.lastfm-stats {
@@ -158,14 +244,15 @@ iframe.lastfm-stats {
     width: calc(100% + 82px);
     height: 138px;
     border: none;
-    background-color: #ffffff;
+    background-color: var(--bg-color);
+    color-scheme: light;
     display: block;
 }
 
 hr.retro-hr {
     border: 0;
-    border-top: 1px solid #999999;
-    border-bottom: 1px solid #eeeeee;
+    border-top: 1px solid var(--border-mid);
+    border-bottom: 1px solid var(--border-hr-bottom);
     margin: 14px 0;
 }
 
@@ -174,7 +261,7 @@ footer {
     text-align: center;
     font-family: Arial, Helvetica, sans-serif;
     font-size: 11px;
-    color: #333333;
+    color: var(--footer-color);
     margin-top: 16px;
     padding-bottom: 16px;
 }
